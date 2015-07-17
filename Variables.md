@@ -17,6 +17,3 @@
 * Net.one -- Encoding variable, DO NOT MODIFY!!!
 * Net.defnull -- Encoding variable, DO NOT MODIFY!!!
 * Net.defone -- Encoding variable, DO NOT MODIFY!!!
-
-
-###### Tree
