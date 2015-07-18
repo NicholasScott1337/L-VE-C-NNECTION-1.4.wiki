@@ -2,7 +2,7 @@
 ---
 ##### Description
 > <dl><dt>Call-Only</dt>
-> <dd>Gets all the currently registered commands on database</dd></dl>
+> <dd>Gets all the currently registered commands in the database</dd></dl>
 
 ##### Returns
 > <dl><dt>Table</dt>
