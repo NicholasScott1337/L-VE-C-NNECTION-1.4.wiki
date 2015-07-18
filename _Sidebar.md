@@ -12,3 +12,21 @@ Functions |
 [Net:disconnect()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/disconnect) |
 [Net:registerCMD()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/registerCMD) |
 [Net:send()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/send) |
+
+Callbacks |
+--- |
+[Net.event.client.connect()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/client.connect) |
+[Net.event.client.receive()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/client.receive) |
+[Net.event.client.disconnect()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/client.disconnect) |
+[Net.event.client.cmdRegistered()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/client.cmdRegistered) |
+[Net.event.client.send()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/client.send) |
+[Net.event.client.kickedFromServer()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/client.kickedFromServer) |
+[Net.event.server.userConnected()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/server.userConnected) |
+[Net.event.server.userDisconnected()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/server.userDisconnected) |
+[Net.event.server.userTimedOut()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/server.userTimedOut) |
+[Net.event.server.userKicked()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/server.userKicked) |
+[Net.event.server.receive()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/server.receive) |
+[Net.event.server.connect()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/server.connect) |
+[Net.event.server.disconnect()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/server.disconnect) |
+[Net.event.server.cmdRegistered](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/server.cmdRegistered) |
+[Net.event.server.send()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/server.send) |
