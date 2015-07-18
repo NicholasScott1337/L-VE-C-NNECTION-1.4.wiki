@@ -5,6 +5,9 @@
 > <dl><dt>Call-Only</dt>
 > <dd>Gets all currently connected users in the database</dd></dl>
 
+##### Parameters
+> None
+
 ##### Returns
 > <dl><dt>Table</dt>
 > <dd>All currently connected users</dd></dl>
