@@ -4,6 +4,9 @@
 > <dl><dt>Call-Only</dt>
 > <dd>Gets all the currently registered commands in the database</dd></dl>
 
+##### Parameters
+> None
+
 ##### Returns
 > <dl><dt>Table</dt>
 > <dd>All currently registered commands</dd>
