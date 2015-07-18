@@ -5,7 +5,7 @@
 > <dd>Gets all the currently registered commands in the database</dd></dl>
 
 ##### Parameters
-> None
+> Nil
 
 ##### Returns
 > <dl><dt>Table</dt>
