@@ -6,7 +6,7 @@
 > <dd>Gets all currently connected users in the database</dd></dl>
 
 ##### Parameters
-> None
+> Nil
 
 ##### Returns
 > <dl><dt>Table</dt>
