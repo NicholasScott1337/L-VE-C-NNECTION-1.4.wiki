@@ -2,7 +2,7 @@
 ---
 ##### Description
 > <dl><dt>Call-Only</dt>
-> <dd>Sets the max ping for the server or client</dd></dl>
+> <dd>Sets the max ping for the server or client, if not set defaults to 100 client, 300 server</dd></dl>
 > If you're running as a client this should be at LEAST half what the server expects of you, this is how long until the server kicks a client. IE. server: 100 PING; client: 50 PING
 
 ##### Parameters
