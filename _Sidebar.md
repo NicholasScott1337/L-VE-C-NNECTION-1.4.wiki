@@ -1,0 +1,14 @@
+Functions |
+--- |
+[Net:commandsRegistered()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/commandsRegistered) |
+[Net:connectedUsers()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/connectedUsers) |
+[Net:kickUser()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/kickUser) |
+[Net:isServer()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/isServer) |
+[Net:setMaxPing()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/setMaxPing) |
+[Net:isClient()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/isClient) |
+[Net:init()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/init) |
+[Net:update()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/update) |
+[Net:connect()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/connect) |
+[Net:disconnect()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/disconnect) |
+[Net:registerCMD()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/registerCMD) |
+[Net:send()](https://github.com/NicholasScott1337/L-VE-C-NNECTION-1.4/wiki/send) |
